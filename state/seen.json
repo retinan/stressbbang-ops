@@ -1,5 +1,7 @@
 {
-  "alerts": {},
+  "alerts": {
+    "token_threads": "2026-12-20"
+  },
   "init": {
     "instagram": true,
     "threads": true,
