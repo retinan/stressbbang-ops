@@ -1,7 +1,7 @@
 {
   "alerts": {
-    "token_ig": "2027-01-01",
-    "token_threads": "2027-01-01"
+    "token_ig": "2027-01-02",
+    "token_threads": "2027-01-02"
   },
   "init": {
     "instagram": true,
